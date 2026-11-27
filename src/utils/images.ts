@@ -1,0 +1,36 @@
+/** Pexels-hosted photography. Swap for CDN-hosted assets in production. */
+export const px = (id: number, w = 900, h = 700) =>
+  `https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=${w}&h=${h}`;
+
+export const IMG = {
+  hero: px(20860577, 1400, 1100),
+  heroAlt: px(5793918, 1000, 1300),
+  homeCare: px(7551611, 1200, 800),
+  about: px(5793798, 1200, 900),
+  back: px(20860586, 800, 600),
+  sports: px(7339492, 800, 600),
+  surgery: px(4067795, 800, 600),
+  elderly: px(33061507, 800, 600),
+  neuro: px(30483021, 800, 600),
+  ortho: px(20860576, 800, 600),
+  posture: px(20860581, 800, 600),
+  mobility: px(5793798, 800, 600),
+  p1: px(31043311, 400, 480),
+  p2: px(32254658, 400, 480),
+  p3: px(6749777, 400, 480),
+  p4: px(32115957, 400, 480),
+  p5: px(5355860, 400, 480),
+  p6: px(5531446, 400, 480),
+  p7: px(32115962, 400, 480),
+  p8: px(4270371, 400, 480),
+  alex: px(32115962, 200, 200),
+  ex1: px(6453424, 700, 500),
+  ex2: px(8846094, 700, 500),
+  ex3: px(6193554, 700, 500),
+  ex4: px(8846512, 700, 500),
+  ex5: px(4506166, 700, 500),
+  ex6: px(6697196, 700, 500),
+  samplePosture: px(5254325, 600, 800),
+  doc1: px(4506072, 700, 500),
+  doc2: px(20860618, 700, 500),
+};
