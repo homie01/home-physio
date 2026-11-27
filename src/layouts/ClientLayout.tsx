@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link, Outlet, useNavigate } from "react-router-dom";
 import { AnimatePresence, motion } from "framer-motion";
-import { Bell, CalendarCheck, CalendarPlus, CreditCard, Dumbbell, HeartPulse, LayoutDashboard, LogOut, Menu, ScanLine, Search, Settings, X } from "lucide-react";
+import { Bell, CalendarCheck, CalendarPlus, CreditCard, HeartPulse, LayoutDashboard, LogOut, Menu, Search, Settings, X } from "lucide-react";
 import { Logo, Avatar } from "@/components/common/ui";
 import { SidebarNav, type NavItem } from "@/components/common/Sidebar";
 import { NotificationBell, PageTransition } from "@/components/common/misc";

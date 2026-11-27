@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import { gsap } from "gsap";
 import { AnimatePresence, motion } from "framer-motion";
-import { ArrowRight, ArrowUpRight, BadgeCheck, Clock, Navigation, Quote, ShieldCheck, Star } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Clock, Quote, ShieldCheck, Star } from "lucide-react";
 import { Button } from "@/components/common/Button";
 import { Photo, Stars } from "@/components/common/ui";
 import { CountUp } from "@/components/common/misc";
@@ -25,7 +25,6 @@ function Hero() {
     const ctx = gsap.context(() => {
       gsap.from(".hero-in", { y: 26, opacity: 0, duration: 0.8, stagger: 0.1, ease: "power3.out" });
       gsap.from(".hero-photo", { opacity: 0, scale: 1.05, duration: 1.3, ease: "power2.out" });
-      gsap.from(".hero-card", { y: 20, opacity: 0, duration: 0.8, delay: 0.9, ease: "power3.out" });
     }, root);
     return () => ctx.revert();
   }, []);
